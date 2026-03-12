@@ -178,3 +178,10 @@ setInterval(criarCoracao,300)
 
 </body>
 </html>
+index.html
+foto1.jpg
+foto2.jpg
+foto3.jpg
+foto4.jpg
+foto5.jpg
+musica.mp3
